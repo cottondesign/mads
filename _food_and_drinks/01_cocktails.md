@@ -52,7 +52,7 @@ subsections:
         description: four pillars olive leaf, house made olive brine
       - name: BUBBLE TROUBLE
         price: 17
-        description: bruot americano, montenegro amaro, lillet blanc
+        description: bruto americano, montenegro amaro, lillet blanc
       - name: Clarified Long Island Iced Tea
         price: 22
         description: vodka, gin, rum, tequila, dry curacao, clarified cola, coconut
